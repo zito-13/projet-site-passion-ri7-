@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  
 }
 header {
   position: sticky;
@@ -463,7 +464,63 @@ body {
     visibility: visible;
   }
 }
+.bonus{
+  margin: 0% 5%;
+  p{
+    font-size: 20px;
+  }
+  
+  .img-presentation{
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-image: url(/assets/images/tartiflette/tartiflette-savoyarde-recette-halal.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    padding: 20% 0%;
+    margin-bottom: 1%;
+    text-align: center;
+    
+    .titre-bonus {
+    background: rgba(0, 0, 0, 0.47);
+    width: auto;
+    border-radius: 20px;
+    h1 {
+      color: white;
+      font-size: 90px;
+    }
+  }
+  }
+  .ingredients{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    .ingredients-ligne{
+      display: flex;
+      gap: 50px;
+      margin-bottom: 2%;
+      img{
+        border: solid grey 1px;
+        border-radius: 12px;
+        box-shadow: 10px 5px 5px rgba(0, 0, 0, 0.643);
+      }
+      p{
+        padding: 4%;
+        text-align: center;
+      }
+  
+    }
+  }
+  .recette{
+    border: solid gray 1px;
+    border-radius: 12px;
+    padding: 3%;
+  }
 
+}
 @media(max-width: 728px) {
   header{
     height: auto;
