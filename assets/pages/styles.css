@@ -403,12 +403,7 @@ body {
           color: white;
         }
       }
-      #nom {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-      }
-      #email {
+      div{
         display: flex;
         align-items: center;
         justify-content: center;
