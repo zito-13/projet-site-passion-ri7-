@@ -1,0 +1,447 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+header {
+  position: sticky;
+  display: flex;
+  justify-content: space-between;
+  background: rgb(160, 1, 1);
+  align-items: center;
+  padding: 0% 1%;
+  height: 50px;
+  z-index: 999;
+  top: 0;
+  img {
+    margin-top: 8px;
+    width: 150px;
+  }
+  input{
+    display: none;
+  }
+  label{
+    display: none;
+  }
+  ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    a {
+      text-decoration: none;
+      color: white;
+      font-size: 20px;
+    }
+    .logo input{
+      display: none
+    }
+  }
+  
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgb(160, 1, 1);
+  height: 50px;
+  padding: 0% 1%;
+  margin-bottom: 0;
+  margin-top: auto;
+  p {
+    color: white;
+  }
+}
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 100vh;
+}
+.accueil {
+  display: flex;
+  flex-direction: column;
+  margin: 0% 5%;
+
+  .presentation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-image: url(/assets/images/caserne-roq.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    padding: 20% 0%;
+    margin-bottom: 1%;
+    text-align: center;
+  }
+  .titre {
+    background: rgba(0, 0, 0, 0.47);
+    width: 80%;
+    border-radius: 20px;
+    h1 {
+      color: white;
+      font-size: 50px;
+    }
+  }
+  .text-presentation {
+    border: solid 1px gray;
+    border-radius: 12px;
+    width: 100%;
+    text-align: center;
+    p {
+      padding: 2%;
+      font-size: 20px;
+    }
+  }
+  .presentation-valeurs-et-qualités {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+    height: auto;
+    margin: 1% 0%;
+    .les-valeurs {
+      border: solid 1px gray;
+      border-radius: 12px;
+      width: 100%;
+      padding: 2%;
+      height: 100%;
+    }
+  }
+}
+.formation {
+  display: flex;
+  flex-direction: column;
+  margin: 0% 5%;
+
+  .image-de-fond {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-image: url(/assets/images/sapeurs\ pompiers.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 20% 0%;
+    margin-bottom: 1%;
+    text-align: center;
+    justify-content: center;
+
+    .titre {
+      background: rgba(0, 0, 0, 0.47);
+      width: 80%;
+      border-radius: 20px;
+      h1 {
+        color: white;
+        font-size: 50px;
+      }
+      p {
+        font-size: 20px;
+        color: white;
+      }
+    }
+  }
+  .les-trois-premier-modules {
+    display: flex;
+    gap: 10px;
+    text-align: center;
+    .suap {
+      border: solid 1px gray;
+      border-radius: 12px;
+      padding: 1%;
+      width: 100%;
+     
+    }
+  }
+  .apres-la-formation-initiale {
+    display: flex;
+    text-align: center;
+    margin: 1% 0%;
+    gap: 10px;
+    .apres-la-fin {
+      border: solid 1px gray;
+      border-radius: 12px;
+      padding: 1%;
+      width: 100%;
+    }
+  }
+}
+.interventions {
+  display: flex;
+  flex-direction: column;
+  margin: 0% 5%;
+  .image-de-fond-interventions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: auto;
+    background-image: url(/assets/images/feudeforet.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100%;
+    padding: 20% 0%;
+    margin-bottom: 1%;
+    text-align: center;
+    justify-content: center;
+
+    .titre {
+      background: rgba(0, 0, 0, 0.47);
+      width: auto;
+      border-radius: 20px;
+      h1 {
+        color: white;
+        font-size: 50px;
+      }
+    }
+  }
+  .schema-des-interventions {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+
+    table {
+      width: 100%;
+      border: 2px solid rgb(140 140 140);
+      th,
+      td {
+        border: solid rgb(160 160 160);
+      }
+    }
+  }
+
+  *,
+  *::after,
+  *::before {
+    box-sizing: border-box;
+  }
+
+  input[type="radio"] {
+    /*évite saut de page et reste accessible*/
+    position: absolute;
+    bottom: 0;
+    left: -9999px;
+  }
+
+  .cadre-slider {
+    width: 100%;
+    max-width: 900px;
+    overflow: hidden;
+    aspect-ratio: 3/2;
+    position: relative;
+    border-radius: 0.75rem;
+    margin: 4rem auto;
+  }
+
+  @supports not (aspect-ratio: 3/2) {
+    .slider-ar {
+      padding-top: 66.67%;
+    }
+  }
+
+  .cadre-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    will-change: transform;
+    transition: transform 0.6s;
+  }
+
+  .slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    overflow: hidden;
+  }
+
+  .slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
+  .slide:nth-of-type(1) {
+    transform: translate3d(0, 0, 0);
+  }
+  .slide:nth-of-type(2) {
+    transform: translate3d(100%, 0, 0);
+  }
+  .slide:nth-of-type(3) {
+    transform: translate3d(200%, 0, 0);
+  }
+  .slide:nth-of-type(4) {
+    transform: translate3d(300%, 0, 0);
+  }
+  .slide:nth-of-type(5) {
+    transform: translate3d(400%, 0, 0);
+  }
+  .slide:nth-of-type(6) {
+    transform: translate3d(500%, 0, 0);
+  }
+
+  .slider:nth-of-type(2):checked ~ .cadre-slide {
+    transform: translate3d(-100%, 0, 0);
+  }
+  .slider:nth-of-type(3):checked ~ .cadre-slide {
+    transform: translate3d(-200%, 0, 0);
+  }
+  .slider:nth-of-type(4):checked ~ .cadre-slide {
+    transform: translate3d(-300%, 0, 0);
+  }
+  .slider:nth-of-type(5):checked ~ .cadre-slide {
+    transform: translate3d(-400%, 0, 0);
+  }
+  .slider:nth-of-type(6):checked ~ .cadre-slide {
+    transform: translate3d(-500%, 0, 0);
+  }
+
+  .slider:nth-of-type(1):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(1)
+    .figcaption,
+  .slider:nth-of-type(2):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(2)
+    .figcaption,
+  .slider:nth-of-type(3):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(3)
+    .figcaption,
+  .slider:nth-of-type(4):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(4)
+    .figcaption,
+  .slider:nth-of-type(5):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(5)
+    .figcaption,
+  .slider:nth-of-type(6):checked
+    ~ .cadre-slide
+    .slide:nth-of-type(6)
+    .figcaption {
+    transform: translate3d(0, 0%, 0);
+  }
+
+  .slider:nth-of-type(1):checked ~ .cadre-miniatures label:nth-of-type(1),
+  .slider:nth-of-type(2):checked ~ .cadre-miniatures label:nth-of-type(2),
+  .slider:nth-of-type(3):checked ~ .cadre-miniatures label:nth-of-type(3),
+  .slider:nth-of-type(4):checked ~ .cadre-miniatures label:nth-of-type(4),
+  .slider:nth-of-type(5):checked ~ .cadre-miniatures label:nth-of-type(5),
+  .slider:nth-of-type(6):checked ~ .cadre-miniatures label:nth-of-type(6) {
+    box-shadow: 0 0 0 3px #000;
+    transform: scale(1);
+  }
+
+  .cadre-miniatures {
+    display: flex;
+    justify-content: center;
+    position: absolute;
+    bottom: 1rem;
+    left: 0;
+    right: 0;
+  }
+
+  .miniatures {
+    transition: transform 0.25s;
+    transform: scale(0.9);
+    aspect-ratio: 1;
+    width: 60px;
+    border-radius: 9999px;
+    z-index: 2;
+    cursor: pointer;
+    margin: 0 0.5rem 0;
+  }
+
+  .miniatures img {
+    background-color: #fafafa;
+    object-fit: cover;
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    border: 2px solid white;
+  }
+
+  @supports not (aspect-ratio: 1) {
+    .miniatures {
+      height: 30px;
+    }
+  }
+
+  .miniatures:hover {
+    transform: scale(1);
+  }
+}
+
+@media(max-width: 728px) {
+  header{
+    height: auto;
+    flex-direction:column;
+    .logo{
+      display: flex;
+      justify-content: start;
+    }
+    input{
+    display: flex;
+  }
+  label{
+    display: flex;
+  }
+    label img{
+      width: 30px;
+      margin-bottom: 10px;
+    }
+    .menu-links{
+      align-items: center;
+      display: none;
+    }
+    ul{
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    img{
+      width: 90px;
+      padding: 0;
+    }
+    #expand-toggle {
+  display: none ;
+}
+#expand-toggle:checked ~ .menu-links {
+  display: flex;
+  flex-direction: column;
+}
+  }
+    .accueil{
+     .presentation-valeurs-et-qualités {
+        flex-direction: column;
+        .les-valeurs{
+            padding: 0;
+        }
+    }   
+    } 
+    .formation{
+        .les-trois-premier-modules {
+            flex-direction: column;
+            .suap{
+                padding: 0;
+            }
+        }
+        .apres-la-formation-initiale{
+            flex-direction: column;
+             .apres-la-fin{
+            padding: 0;
+        }
+        }
+       
+    }
+}
