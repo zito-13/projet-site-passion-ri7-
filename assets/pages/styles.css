@@ -381,6 +381,90 @@ body {
     transform: scale(1);
   }
 }
+.formulaire {
+  #formulairebox {
+    border-radius: 12px;
+    display: flex;
+    padding: 1%;
+    background:rgba(160, 1, 1, 0.772) ;
+    margin: 2%;
+    form {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      width: 100%;
+      fieldset {
+        border-radius: 12px;
+      }
+      legend {
+        h2 {
+          font-size: 60px;
+          color: white;
+        }
+      }
+      #nom {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      #email {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      label {
+        font-size: 20px;
+        color: white;
+        width: 70%;
+      }
+      input {
+        border-radius: 12px;
+        height: 70%;
+        width: 50%;
+        padding: 0% 1%;
+      }
+    }
+    #button {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+  #textaera {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5%;
+    textarea {
+      width: 100%;
+    }
+  }
+  #message {
+    display: none;
+  }
+  .expandable {
+    display: flex;
+    flex-direction: column;
+    visibility: collapse;
+    background: #dddddd;
+    border-radius: 12px;
+    padding: 5%;
+    margin: 2%;
+    width: 100%;
+  }
+  #expandable-btn {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(160, 1, 1);
+    border: 1px solid;
+    border-radius: 12px;
+  }
+  #message:checked ~ .expandable {
+    visibility: visible;
+  }
+}
 
 @media(max-width: 728px) {
   header{
